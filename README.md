@@ -7,8 +7,10 @@ Build versioned grading rubrics from human-scored examples. The import name is `
 
 ## Installation
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-rubric-builder
+pip install "git+https://github.com/Trysac/u228-rubric-builder"
 ```
 
 ## Usage
