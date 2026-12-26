@@ -1,6 +1,5 @@
 # trysac-rubric-builder
 
-[![PyPI version](https://badge.fury.io/py/trysac-rubric-builder.svg)](https://badge.fury.io/py/trysac-rubric-builder)
 [![CI](https://github.com/Trysac/u228-rubric-builder/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u228-rubric-builder/actions/workflows/ci.yml)
 
 Build versioned grading rubrics from human-scored examples. The import name is `rubric_builder`; the package has no runtime dependencies. Scores are anchored to example IDs, rubric content has a SHA-256 fingerprint, and `Rubric.next_version` computes a semantic version from the difference between two rubrics.
